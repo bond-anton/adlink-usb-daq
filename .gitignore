@@ -1,0 +1,6 @@
+# Project exclude paths
+/.tox
+/.venv
+/data/*.bin
+__pycache__
+uv.lock
